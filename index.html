@@ -4,7 +4,7 @@
 <script>
 const $=id=>document.getElementById(id);const film=$('film');
 // L'ordine deve coincidere con quello delle immagini nel file targets.mind.
-const scenes=[{title:'La Bottega dei Giocattoli',video:'scena0.mp4'},{title:'Completa la parola segreta',video:'scena2.mp4'}];
+const scenes=[{title:'La Bottega dei Giocattoli',video:'scena0.mp4'},{title:'Completa la parola segreta',video:'scena2.mp4'},{title:'Scena 1',video:'scena1.mp4'},{title:'Scena 3',video:'scena3.mp4'},{title:'Scena 4',video:'scena4.mp4'},{title:'Scena 5',video:'scena5.mp4'},{title:'Scena 6',video:'scena6.mp4'}];
 let scene,active=false,ready=false,blocked=new Set(),visible=new Set(),generation=0;
 function status(s){$('status').textContent=s}
 function notice(s){$('notice').textContent=s;$('notice').hidden=!s}
